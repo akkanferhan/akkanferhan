@@ -25,7 +25,7 @@ struct Ferhan {
 ### › Experience Trail
 
 ```
-Vodafone → Getir → N11 → THY
+Vodafone → Getir → N11 → THY → TURKCELL
 ```
 
 ### › Skills
